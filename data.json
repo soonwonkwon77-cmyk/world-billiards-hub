@@ -1,0 +1,168 @@
+{
+  "lastUpdated": "2026-12-28",
+  "siteNote": "공개된 공식 투어 정보와 주요 매체 소식을 정리한 샘플 큐레이션 데이터입니다.",
+  "news": [
+    {
+      "id": "carom-1",
+      "category": "carom",
+      "categoryLabel": "캐롬",
+      "date": "2026-12-12",
+      "title": "에디 멕스, UMB 3쿠션 세계 랭킹 1위… 조명우 2위로 추격",
+      "summary": [
+        "UMB(세계캐롬연맹) 최신 26/2026 에디션 랭킹에서 벨기에의 에디 멕스가 464점으로 선두를 지켰다.",
+        "한국의 간판 조명우가 396점으로 2위에 오르며 선두권 경쟁을 이어가고 있다.",
+        "튀르키예의 베르카이 카라쿠르트가 324점으로 3위에 자리했다."
+      ],
+      "source": "UMB (세계캐롬연맹)",
+      "url": "https://www.umb-carom.org/ranking"
+    },
+    {
+      "id": "carom-2",
+      "category": "carom",
+      "categoryLabel": "캐롬",
+      "date": "2026-12-14",
+      "title": "2026 후르가다 3쿠션 월드컵 종료… 2027 시즌 국제 일정 확정",
+      "summary": [
+        "12월 초 이집트 후르가다에서 열린 2026 시즌 마지막 3쿠션 월드컵이 성공적으로 막을 내렸다.",
+        "UMB는 2027년 2월 팀 세계선수권대회를 시작으로 콜롬비아·베트남·튀르키예·포르투갈 월드컵 일정을 공개했다.",
+        "2027년 10월에는 세계 3쿠션 선수권대회가 예정되어 있다."
+      ],
+      "source": "UMB Official Calendar",
+      "url": "https://www.umb-carom.org/calendar"
+    },
+    {
+      "id": "snooker-1",
+      "category": "snooker",
+      "categoryLabel": "스누커",
+      "date": "2026-12-20",
+      "title": "우이쩌, 스코티시 오픈 우승으로 크리스마스 세계 랭킹 1위 등극",
+      "summary": [
+        "중국 에이스 우이쩌가 에든버러에서 열린 스코티시 오픈 결승에서 저우웨룽을 9-3으로 꺾고 우승했다.",
+        "시즌 두 번째 랭킹 타이틀과 상금 £100,000을 추가하며 WST 세계 랭킹 1위(£1,395,900)에 올랐다.",
+        "자오신퉁이 2위, 잉글랜드의 저드 트럼프가 3위로 뒤를 잇고 있다."
+      ],
+      "source": "World Snooker Tour",
+      "url": "https://www.wst.tv/news/2026/december/20/Johnstone-s-Paint-World-Rankings-Update--Wu-Is-Christmas-Number-One/"
+    },
+    {
+      "id": "snooker-2",
+      "category": "snooker",
+      "categoryLabel": "스누커",
+      "date": "2026-12-22",
+      "title": "2027 존스톤 페인트 마스터스 개막 임박… 트리플 크라운 열기 고조",
+      "summary": [
+        "세계 최정상 16인만 초청되는 마스터스가 2027년 1월 10일 런던 알렉산드라 팰리스에서 개막한다.",
+        "우승 상금 £350,000, 총상금 £1,015,000 규모로 1월 17일까지 치열한 승부가 펼쳐진다.",
+        "직전 대회 챔피언 카이런 윌슨을 비롯해 상위 랭커들이 모두 출전할 예정이다."
+      ],
+      "source": "World Snooker Tour",
+      "url": "https://www.wst.tv/themasters"
+    },
+    {
+      "id": "pool-1",
+      "category": "pool",
+      "categoryLabel": "포켓볼",
+      "date": "2026-12-24",
+      "title": "카를로 비아도, 2026 월드 나인볼 투어 세계 1위로 시즌 마감",
+      "summary": [
+        "필리핀의 카를로 비아도가 하노이 대회를 끝으로 2026 WNT 랭킹 총상금 $302,750을 기록하며 1위를 수성했다.",
+        "싱가포르의 알로이시우스 얍이 $15,320 차이로 2위, 프란시스코 산체스 루이즈가 3위를 차지했다.",
+        "2026년 단일 연도 상금 부문에서는 산체스 루이즈가 가장 높은 기록을 세웠다."
+      ],
+      "source": "Rack IQ",
+      "url": "https://www.rackiq.app/news/world-nineball-tour-standings-for-2026-biado-ends-first-sanchez-ruiz/"
+    },
+    {
+      "id": "pool-2",
+      "category": "pool",
+      "categoryLabel": "포켓볼",
+      "date": "2026-12-01",
+      "title": "팀 유럽, 모스코니컵 7연패 달성… 대서양 대항전 독주 이어가",
+      "summary": [
+        "유럽 대표팀이 2026 모스코니컵에서 미국을 꺾고 대회 사상 최초 7연패 금자탑을 쌓았다.",
+        "시즌 말 포켓볼 최대 팀 이벤트다운 명승부 속에 유럽 선수들의 안정적인 세이프티와 브레이크가 빛났다.",
+        "차기 WNT 랭킹 이벤트는 2027년 1월 대만 타이베이 오픈으로 시작된다."
+      ],
+      "source": "Absolute Pool",
+      "url": "https://absolute-pool.com/tag/nineball-world-rankings/"
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "t-1",
+      "category": "carom",
+      "categoryLabel": "캐롬",
+      "name": "2026 후르가다 3쿠션 당구 월드컵",
+      "dateRange": "2026.12.06 – 12.12",
+      "location": "이집트 후르가다",
+      "status": "종료",
+      "broadcast": "UMB 공식 스트리밍 · SOOP",
+      "officialUrl": "https://www.umb-carom.org/events/308"
+    },
+    {
+      "id": "t-2",
+      "category": "snooker",
+      "categoryLabel": "스누커",
+      "name": "2027 챔피언십 리그 스누커 인비테이셔널",
+      "dateRange": "2026.12.21 – 2027.01.23",
+      "location": "영국 레스터 (마티올리 아레나)",
+      "status": "진행중",
+      "broadcast": "WST Play · 공식 유튜브",
+      "officialUrl": "https://championshipleaguesnooker.co.uk/"
+    },
+    {
+      "id": "t-3",
+      "category": "pool",
+      "categoryLabel": "포켓볼",
+      "name": "2027 타이베이 오픈 9볼",
+      "dateRange": "2027.01.06 – 01.10",
+      "location": "대만 타이베이",
+      "status": "예정",
+      "broadcast": "WNT TV · 유튜브 라이브",
+      "officialUrl": "https://worldnineballtour.com/"
+    },
+    {
+      "id": "t-4",
+      "category": "snooker",
+      "categoryLabel": "스누커",
+      "name": "2027 존스톤 페인트 마스터스",
+      "dateRange": "2027.01.10 – 01.17",
+      "location": "영국 런던 (알렉산드라 팰리스)",
+      "status": "예정",
+      "broadcast": "BBC · Eurosport · WST Play",
+      "officialUrl": "https://www.wst.tv/themasters"
+    }
+  ],
+  "rankings": {
+    "carom": {
+      "label": "캐롬 · UMB 3쿠션",
+      "updatedAt": "2026-12-12 기준 (Ed. 26/2026)",
+      "officialUrl": "https://www.umb-carom.org/ranking",
+      "players": [
+        { "rank": 1, "name": "에디 멕스", "country": "BE", "score": "464 pts" },
+        { "rank": 2, "name": "조명우", "country": "KR", "score": "396 pts" },
+        { "rank": 3, "name": "베르카이 카라쿠르트", "country": "TR", "score": "324 pts" }
+      ]
+    },
+    "snooker": {
+      "label": "스누커 · WST 월드 랭킹",
+      "updatedAt": "2026-12-21 기준 (누적 상금)",
+      "officialUrl": "https://www.wst.tv/rankings",
+      "players": [
+        { "rank": 1, "name": "우이쩌", "country": "CN", "score": "£1,395,900" },
+        { "rank": 2, "name": "자오신퉁", "country": "CN", "score": "£1,305,300" },
+        { "rank": 3, "name": "저드 트럼프", "country": "ENG", "score": "£1,122,550" }
+      ]
+    },
+    "pool": {
+      "label": "포켓볼 · WNT 9볼 투어",
+      "updatedAt": "2026-12 기준 (투어 상금)",
+      "officialUrl": "https://worldnineballtour.com/rankings/",
+      "players": [
+        { "rank": 1, "name": "카를로 비아도", "country": "PH", "score": "$302,750" },
+        { "rank": 2, "name": "알로이시우스 얍", "country": "SG", "score": "$287,430" },
+        { "rank": 3, "name": "프란시스코 산체스 루이즈", "country": "ES", "score": "$212,025" }
+      ]
+    }
+  }
+}

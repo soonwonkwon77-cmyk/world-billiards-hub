@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>세계 당구 소식 | World Billiards Hub</title>
+  <meta
+    name="description"
+    content="캐롬(3쿠션), 스누커, 포켓볼(9볼)의 최신 뉴스, 국제 대회 일정, 세계 랭킹을 한눈에 모아보는 한국어 당구 큐레이션 매거진."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%230F5C43'/%3E%3Ccircle cx='11.6' cy='19.2' r='5' fill='%23F7F5F0'/%3E%3Ccircle cx='20.4' cy='19.2' r='5' fill='%23F5C542'/%3E%3Ccircle cx='16' cy='11.4' r='5' fill='%23C93B3B'/%3E%3Ccircle cx='14.6' cy='9.9' r='1.3' fill='%23FFFFFF' fill-opacity='0.6'/%3E%3C/svg%3E"
+  />
+
+  <!-- 초기 렌더링 시 테마 깜빡임 방지 -->
+  <script>
+    (function () {
+      try {
+        const saved = localStorage.getItem('wbh-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {
+        // localStorage 접근 불가 환경에서는 시스템 기본값 사용
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts & Pretendard -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    as="style"
+    crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Pretendard Variable"', 'Pretendard', '-apple-system', 'BlinkMacSystemFont', '"Apple SD Gothic Neo"', '"Noto Sans KR"', 'sans-serif'],
+            serif: ['Newsreader', 'Georgia', 'serif'],
+          },
+          colors: {
+            paper: {
+              DEFAULT: '#F7F5F0',
+              subtle: '#EFECE4',
+            },
+            obsidian: {
+              DEFAULT: '#0E1311',
+              surface: '#151C19',
+              elevated: '#1C2521',
+            },
+            felt: {
+              DEFAULT: '#0F5C43',
+              hover: '#0B4935',
+              light: '#45B08C',
+            },
+            ink: {
+              DEFAULT: '#161B18',
+              muted: '#556059',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* 스포츠 매거진 타이포그래피 디테일 */
+    body {
+      font-feature-settings: "tnum" 0;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+
+    input[type="search"]::-webkit-search-decoration,
+    input[type="search"]::-webkit-search-cancel-button,
+    input[type="search"]::-webkit-search-results-button,
+    input[type="search"]::-webkit-search-results-decoration {
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 탭 스크롤바 숨김 (모바일 가로 스크롤용) */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* 은은한 카드 진입 애니메이션 */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-up {
+      animation: fadeUp 0.28s ease-out both;
+    }
+
+    /* 미세한 뉴스프린트 종이 질감 */
+    .paper-grain {
+      background-image: radial-gradient(rgba(22, 27, 24, 0.03) 1px, transparent 0);
+      background-size: 20px 20px;
+    }
+    .dark .paper-grain {
+      background-image: radial-gradient(rgba(242, 240, 234, 0.035) 1px, transparent 0);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink dark:bg-obsidian dark:text-[#F2F0EA] transition-colors duration-200 min-h-screen flex flex-col">
+
+  <!-- 상단 고정 헤더 -->
+  <header class="sticky top-0 z-40 border-b border-[#E3DFD4] dark:border-[#242F2A] bg-paper/92 dark:bg-obsidian/92 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- 사이트 로고 -->
+      <a href="#top" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-felt rounded-md" aria-label="세계 당구 소식 홈으로 이동">
+        <div class="w-9 h-9 rounded-full bg-felt dark:bg-felt-light/15 border border-felt/20 dark:border-felt-light/30 flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:scale-105">
+          <!-- 캐롬 3구 심볼 SVG -->
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="8.5" cy="14.5" r="4.2" class="fill-[#F7F5F0] dark:fill-[#F2F0EA]" />
+            <circle cx="15.8" cy="14.5" r="4.2" class="fill-[#F5C542]" />
+            <circle cx="12.15" cy="8.2" r="4.2" class="fill-[#C93B3B]" />
+            <circle cx="11" cy="7" r="1.1" fill="white" fill-opacity="0.55" />
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="text-[15px] sm:text-base font-bold tracking-tight text-ink dark:text-[#F2F0EA]">
+            세계 당구 소식
+          </div>
+          <div class="font-serif italic text-[11px] sm:text-xs text-ink-muted dark:text-[#96A49C] tracking-wide">
+            World Billiards Hub
+          </div>
+        </div>
+      </a>
+
+      <!-- 우측 메타 정보 & 테마 토글 -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <div class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white dark:bg-obsidian-surface border border-[#E3DFD4] dark:border-[#242F2A] text-xs text-ink-muted dark:text-[#A3B0A8]">
+          <span class="w-1.5 h-1.5 rounded-full bg-felt dark:bg-felt-light" aria-hidden="true"></span>
+          <span>최종 업데이트</span>
+          <time id="last-updated" class="font-semibold text-ink dark:text-[#F2F0EA] tabular-nums">—</time>
+        </div>
+
+        <button
+          id="theme-toggle"
+          type="button"
+          class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white dark:bg-obsidian-surface border border-[#E3DFD4] dark:border-[#242F2A] text-ink dark:text-[#F2F0EA] hover:border-felt/50 dark:hover:border-felt-light/50 transition-colors cursor-pointer"
+          aria-label="다크 모드로 전환"
+          title="라이트/다크 모드 전환"
+        >
+          <!-- 해 아이콘 (다크 모드에서 표시) -->
+          <svg id="icon-sun" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- 달 아이콘 (라이트 모드에서 표시) -->
+          <svg id="icon-moon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 매거진 마스트헤드 섹션 -->
+  <section id="top" class="paper-grain border-b border-[#E3DFD4] dark:border-[#242F2A]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-6 sm:pt-10 sm:pb-7">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5">
+        <div class="max-w-2xl">
+          <div class="flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-felt dark:text-felt-light mb-2">
+            <span>Global Cue Sports Digest</span>
+            <span class="text-[#C7C2B6] dark:text-[#3A4640]" aria-hidden="true">/</span>
+            <span class="sm:hidden normal-case font-medium text-ink-muted dark:text-[#9AA69F] tabular-nums" id="last-updated-mobile">—</span>
+            <span class="hidden sm:inline font-medium tracking-normal normal-case text-ink-muted dark:text-[#9AA69F]">캐롬 · 스누커 · 포켓볼 큐레이션</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl lg:text-[2.35rem] font-extrabold tracking-tight text-ink dark:text-[#F7F5F0] leading-[1.2]">
+            전 세계 당구 투어의 핵심 흐름을<br class="hidden sm:block" /> 한눈에 읽다
+          </h1>
+          <p class="mt-2.5 text-sm sm:text-[15px] text-ink-muted dark:text-[#A3B0A8] leading-relaxed">
+            UMB·WST·WNT 주요 뉴스 요약, 다가오는 국제 대회 일정, 종목별 최상위 랭킹을 정제된 리포트로 제공합니다.
+          </p>
+        </div>
+
+        <!-- 간결한 현황 지표 -->
+        <dl class="flex items-center gap-6 sm:gap-8 pt-2 md:pt-0 border-t md:border-t-0 border-[#E3DFD4] dark:border-[#242F2A]">
+          <div>
+            <dt class="text-[11px] font-medium text-ink-muted dark:text-[#96A49C] tracking-wide">표시 소식</dt>
+            <dd id="stat-news-count" class="mt-0.5 font-serif text-2xl sm:text-3xl font-semibold text-ink dark:text-[#F2F0EA] tabular-nums">0</dd>
+          </div>
+          <div class="w-px h-9 bg-[#E3DFD4] dark:bg-[#242F2A]" aria-hidden="true"></div>
+          <div>
+            <dt class="text-[11px] font-medium text-ink-muted dark:text-[#96A49C] tracking-wide">대회 일정</dt>
+            <dd id="stat-tournament-count" class="mt-0.5 font-serif text-2xl sm:text-3xl font-semibold text-ink dark:text-[#F2F0EA] tabular-nums">0</dd>
+          </div>
+          <div class="w-px h-9 bg-[#E3DFD4] dark:bg-[#242F2A]" aria-hidden="true"></div>
+          <div>
+            <dt class="text-[11px] font-medium text-ink-muted dark:text-[#96A49C] tracking-wide">진행·예정</dt>
+            <dd id="stat-active-count" class="mt-0.5 font-serif text-2xl sm:text-3xl font-semibold text-felt dark:text-felt-light tabular-nums">0</dd>
+          </div>
+        </dl>
+      </div>
+
+      <!-- 종목 필터 탭 + 실시간 검색창 -->
+      <div class="mt-7 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <nav
+          class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5"
+          role="tablist"
+          aria-label="당구 종목 필터"
+          id="category-tabs"
+        >
+          <button
+            type="button"
+            role="tab"
+            data-category="all"
+            aria-selected="true"
+            class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all cursor-pointer border"
+          >
+            전체
+          </button>
+          <button
+            type="button"
+            role="tab"
+            data-category="carom"
+            aria-selected="false"
+            class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all cursor-pointer border inline-flex items-center gap-2"
+          >
+            <span class="w-2 h-2 rounded-full bg-[#B03A3A]" aria-hidden="true"></span>
+            캐롬
+          </button>
+          <button
+            type="button"
+            role="tab"
+            data-category="snooker"
+            aria-selected="false"
+            class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all cursor-pointer border inline-flex items-center gap-2"
+          >
+            <span class="w-2 h-2 rounded-full bg-[#0F5C43] dark:bg-[#45B08C]" aria-hidden="true"></span>
+            스누커
+          </button>
+          <button
+            type="button"
+            role="tab"
+            data-category="pool"
+            aria-selected="false"
+            class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all cursor-pointer border inline-flex items-center gap-2"
+          >
+            <span class="w-2 h-2 rounded-full bg-[#1D5B8C] dark:bg-[#60A5FA]" aria-hidden="true"></span>
+            포켓볼
+          </button>
+        </nav>
+
+        <!-- 실시간 검색창 -->
+        <div class="relative w-full lg:w-80 xl:w-96">
+          <label for="search-input" class="sr-only">뉴스 제목, 요약, 대회명 검색</label>
+          <svg
+            class="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-ink-muted dark:text-[#8E9B93]"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="뉴스 제목·요약·대회명 검색"
+            autocomplete="off"
+            class="w-full pl-10 pr-20 py-2.5 rounded-full bg-white dark:bg-obsidian-surface border border-[#DDD8CC] dark:border-[#2A3530] text-sm text-ink dark:text-[#F2F0EA] placeholder:text-[#8B928C] dark:placeholder:text-[#718078] focus:outline-none focus:ring-2 focus:ring-felt/30 dark:focus:ring-felt-light/30 focus:border-felt dark:focus:border-felt-light transition-all"
+          />
+          <button
+            id="search-clear"
+            type="button"
+            class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-xs font-medium px-2 py-0.5 rounded-full bg-paper-subtle dark:bg-obsidian-elevated text-ink-muted dark:text-[#A3B0A8] hover:text-ink dark:hover:text-white cursor-pointer"
+            aria-label="검색어 지우기"
+          >
+            지우기
+          </button>
+          <kbd
+            id="search-kbd"
+            class="hidden sm:inline-flex absolute right-3.5 top-1/2 -translate-y-1/2 items-center px-1.5 py-0.5 rounded border border-[#E3DFD4] dark:border-[#2E3A34] bg-paper dark:bg-obsidian text-[11px] font-medium text-ink-muted dark:text-[#8E9B93]"
+            aria-hidden="true"
+          >/</kbd>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 메인 콘텐츠 영역 -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+
+    <!-- 로컬 파일 실행(CORS) 오류 안내 배너 -->
+    <section
+      id="error-banner"
+      class="hidden mb-8 rounded-2xl border border-[#DFC7A8] dark:border-[#5C4930] bg-[#FFF9F0] dark:bg-[#231D15] p-6 sm:p-7"
+      role="alert"
+    >
+      <div class="flex flex-col sm:flex-row sm:items-start gap-4">
+        <div class="w-10 h-10 rounded-full bg-[#F5E6CE] dark:bg-[#3A2E1E] text-[#8F5A16] dark:text-[#E7B56C] flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path>
+            <path d="M12 9v4"></path>
+            <path d="M12 17h.01"></path>
+          </svg>
+        </div>
+        <div class="flex-1 min-w-0">
+          <h2 class="text-base sm:text-lg font-bold text-[#4A3211] dark:text-[#F4DFC0]">
+            data.json 파일을 불러오지 못했습니다
+          </h2>
+          <p id="error-message" class="mt-1.5 text-sm text-[#6E4F22] dark:text-[#D9C09A] leading-relaxed">
+            브라우저 보안 정책(CORS) 때문에 <code class="px-1.5 py-0.5 rounded bg-[#F0E2CA] dark:bg-[#33281A] text-xs font-mono">file://</code> 경로에서 직접 열면 <code class="px-1.5 py-0.5 rounded bg-[#F0E2CA] dark:bg-[#33281A] text-xs font-mono">data.json</code> 로드가 차단됩니다. 로컬 웹 서버로 실행해 주세요.
+          </p>
+          <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-[13px]">
+            <div class="rounded-xl bg-white/80 dark:bg-obsidian-surface border border-[#E8D5BA] dark:border-[#4A3B28] p-3.5">
+              <div class="font-semibold text-[#4A3211] dark:text-[#F4DFC0] mb-1">방법 1 · VS Code Live Server (권장)</div>
+              <p class="text-[#6E4F22] dark:text-[#CDB48D]">확장 프로그램에서 Live Server 설치 후 <strong>index.html</strong> 우클릭 → <em>Open with Live Server</em></p>
+            </div>
+            <div class="rounded-xl bg-white/80 dark:bg-obsidian-surface border border-[#E8D5BA] dark:border-[#4A3B28] p-3.5">
+              <div class="font-semibold text-[#4A3211] dark:text-[#F4DFC0] mb-1">방법 2 · 터미널 간단 서버</div>
+              <div class="flex items-center justify-between gap-2 mt-1">
+                <code class="font-mono text-xs text-[#4A3211] dark:text-[#E9D3B0] bg-[#F5ECDE] dark:bg-[#2C2318] px-2 py-1 rounded truncate">python3 -m http.server 8000</code>
+                <button
+                  id="copy-cmd-btn"
+                  type="button"
+                  class="shrink-0 px-2.5 py-1 rounded-md border border-[#DFC7A8] dark:border-[#5C4930] bg-white dark:bg-obsidian text-[#5E4118] dark:text-[#F4DFC0] text-xs font-medium hover:bg-[#FAF1E2] dark:hover:bg-[#33281A] transition-colors cursor-pointer"
+                >
+                  복사
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 flex flex-wrap items-center gap-2.5">
+            <button
+              id="retry-btn"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#6E4512] dark:bg-[#D5A355] text-white dark:text-[#1A150E] text-xs sm:text-sm font-semibold hover:opacity-90 transition-opacity cursor-pointer"
+            >
+              다시 시도
+            </button>
+            <span class="text-xs text-[#7D6035] dark:text-[#BFA682]">Cloudflare Pages 등 정적 호스팅에 업로드하면 별도 설정 없이 바로 작동합니다.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 본문 12컬럼 그리드 -->
+    <div id="content-layout" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+      <!-- 좌측 메인 영역 (뉴스 + 대회 일정) -->
+      <div class="lg:col-span-8 space-y-12 min-w-0">
+
+        <!-- 최신 소식 섹션 -->
+        <section aria-labelledby="news-heading">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 pb-3 mb-5 border-b border-[#D8D3C6] dark:border-[#2A3530]">
+            <div class="flex items-baseline gap-2.5">
+              <h2 id="news-heading" class="text-xl sm:text-2xl font-bold tracking-tight text-ink dark:text-[#F2F0EA]">
+                최신 소식
+              </h2>
+              <span class="font-serif italic text-xs sm:text-sm text-ink-muted dark:text-[#96A49C]">Latest Briefings</span>
+            </div>
+            <p id="news-result-meta" class="text-xs sm:text-sm text-ink-muted dark:text-[#9AA69F]" aria-live="polite">
+              데이터 불러오는 중…
+            </p>
+          </div>
+
+          <!-- 로딩 스켈레톤 -->
+          <div id="news-skeleton" class="grid grid-cols-1 md:grid-cols-2 gap-5" aria-hidden="true">
+            <div class="rounded-2xl bg-white dark:bg-obsidian-surface border border-[#E6E2D8] dark:border-[#242F2A] p-6 h-56 animate-pulse">
+              <div class="h-4 w-20 bg-[#EAE6DC] dark:bg-[#222D28] rounded mb-4"></div>
+              <div class="h-5 w-4/5 bg-[#EAE6DC] dark:bg-[#222D28] rounded mb-2"></div>
+              <div class="h-5 w-2/3 bg-[#EAE6DC] dark:bg-[#222D28] rounded mb-5"></div>
+              <div class="space-y-2">
+                <div class="h-3 w-full bg-[#EFECE4] dark:bg-[#1E2723] rounded"></div>
+                <div class="h-3 w-11/12 bg-[#EFECE4] dark:bg-[#1E2723] rounded"></div>
+              </div>
+            </div>
+            <div class="rounded-2xl bg-white dark:bg-obsidian-surface border border-[#E6E2D8] dark:border-[#242F2A] p-6 h-56 animate-pulse">
+              <div class="h-4 w-20 bg-[#EAE6DC] dark:bg-[#222D28] rounded mb-4"></div>
+              <div class="h-5 w-4/5 bg-[#EAE6DC] dark:bg-[#222D28] rounded mb-2"></div>
+              <div class="h-5 w-2/3 bg-[#EAE6DC] dark:bg-[#222D28] rounded mb-5"></div>
+              <div class="space-y-2">
+                <div class="h-3 w-full bg-[#EFECE4] dark:bg-[#1E2723] rounded"></div>
+                <div class="h-3 w-10/12 bg-[#EFECE4] dark:bg-[#1E2723] rounded"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 뉴스 카드 컨테이너 -->
+          <div id="news-grid" class="hidden grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+        </section>
+
+        <!-- 다가오는 대회 일정 섹션 -->
+        <section aria-labelledby="tournaments-heading">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 pb-3 mb-5 border-b border-[#D8D3C6] dark:border-[#2A3530]">
+            <div class="flex items-baseline gap-2.5">
+              <h2 id="tournaments-heading" class="text-xl sm:text-2xl font-bold tracking-tight text-ink dark:text-[#F2F0EA]">
+                다가오는 대회 일정
+              </h2>
+              <span class="font-serif italic text-xs sm:text-sm text-ink-muted dark:text-[#96A49C]">Tournament Calendar</span>
+            </div>
+            <p id="tournament-result-meta" class="text-xs sm:text-sm text-ink-muted dark:text-[#9AA69F]" aria-live="polite"></p>
+          </div>
+
+          <!-- 대회 목록 컨테이너 -->
+          <div id="tournament-list" class="space-y-3.5"></div>
+        </section>
+
+      </div>
+
+      <!-- 우측 랭킹 요약 사이드바 -->
+      <aside class="lg:col-span-4 lg:sticky lg:top-24 space-y-6 min-w-0" aria-labelledby="ranking-heading">
+        <div class="rounded-2xl bg-white dark:bg-obsidian-surface border border-[#E3DFD4] dark:border-[#242F2A] overflow-hidden shadow-[0_1px_2px_rgba(22,27,24,0.03)]">
+          <div class="px-5 py-4 bg-paper-subtle/70 dark:bg-obsidian-elevated/70 border-b border-[#E3DFD4] dark:border-[#242F2A] flex items-center justify-between gap-2">
+            <div>
+              <h2 id="ranking-heading" class="text-base font-bold tracking-tight text-ink dark:text-[#F2F0EA]">
+                세계 랭킹 요약
+              </h2>
+              <p id="ranking-subtitle" class="text-xs text-ink-muted dark:text-[#9AA69F] mt-0.5">
+                선택된 종목의 상위 랭킹
+              </p>
+            </div>
+            <span class="font-serif italic text-xs text-felt dark:text-felt-light font-semibold">Top 3</span>
+          </div>
+
+          <div id="ranking-panel" class="divide-y divide-[#EDE9DF] dark:divide-[#242F2A]">
+            <!-- JS로 렌더링 -->
+            <div class="p-5 space-y-3 animate-pulse">
+              <div class="h-4 w-32 bg-[#EAE6DC] dark:bg-[#222D28] rounded"></div>
+              <div class="h-10 w-full bg-[#EFECE4] dark:bg-[#1E2723] rounded-lg"></div>
+              <div class="h-10 w-full bg-[#EFECE4] dark:bg-[#1E2723] rounded-lg"></div>
+              <div class="h-10 w-full bg-[#EFECE4] dark:bg-[#1E2723] rounded-lg"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 편집 & 배포 안내 카드 -->
+        <div class="rounded-2xl bg-[#EEF3F0] dark:bg-[#14201C] border border-[#D4E0DA] dark:border-[#253A32] p-5">
+          <h3 class="text-sm font-bold text-ink dark:text-[#F2F0EA]">큐레이션 업데이트 방식</h3>
+          <p id="site-note" class="mt-2 text-xs leading-relaxed text-ink-muted dark:text-[#A3B4AC]">
+            별도 서버나 유료 API 없이 <code class="font-mono text-[11px] bg-white/80 dark:bg-obsidian px-1 py-0.5 rounded">data.json</code> 파일만 갱신해 Cloudflare Pages에 배포할 수 있는 정적 구조입니다.
+          </p>
+          <div class="mt-4 pt-3.5 border-t border-[#D4E0DA] dark:border-[#253A32] flex flex-wrap gap-2">
+            <a
+              href="https://www.umb-carom.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-medium px-2.5 py-1 rounded-full bg-white dark:bg-obsidian-surface border border-[#D4E0DA] dark:border-[#2D443B] text-ink dark:text-[#E5ECE8] hover:border-felt dark:hover:border-felt-light transition-colors"
+            >
+              UMB ↗
+            </a>
+            <a
+              href="https://www.wst.tv/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-medium px-2.5 py-1 rounded-full bg-white dark:bg-obsidian-surface border border-[#D4E0DA] dark:border-[#2D443B] text-ink dark:text-[#E5ECE8] hover:border-felt dark:hover:border-felt-light transition-colors"
+            >
+              WST ↗
+            </a>
+            <a
+              href="https://worldnineballtour.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-medium px-2.5 py-1 rounded-full bg-white dark:bg-obsidian-surface border border-[#D4E0DA] dark:border-[#2D443B] text-ink dark:text-[#E5ECE8] hover:border-felt dark:hover:border-felt-light transition-colors"
+            >
+              WNT ↗
+            </a>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="border-t border-[#E3DFD4] dark:border-[#242F2A] bg-paper-subtle/60 dark:bg-obsidian-surface/60 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ink-muted dark:text-[#8E9B93]">
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-ink dark:text-[#E6E4DD]">세계 당구 소식</span>
+        <span aria-hidden="true">·</span>
+        <span class="font-serif italic">World Billiards Hub</span>
+      </div>
+      <div class="text-center sm:text-right">
+        모든 외부 기사 및 대회 정보의 저작권은 각 원문 매체와 공식 연맹에 있습니다. · Static Ready for Cloudflare Pages
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
