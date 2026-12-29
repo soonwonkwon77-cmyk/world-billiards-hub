@@ -30,11 +30,15 @@ KST = dt.timezone(dt.timedelta(hours=9))
 USER_AGENT = "Mozilla/5.0 (compatible; WorldBilliardsHubBot/1.0; +https://github.com/soonwonkwon77-cmyk/world-billiards-hub)"
 
 MAX_ITEMS_PER_CATEGORY = 3
-MAX_AGE_DAYS = 180
+MAX_AGE_DAYS = 240
 
 SOURCE_NAME_ALIASES = {
     "mkbn.mk.co.kr": "MK빌리어드",
     "programs.sbs.co.kr": "SBS",
+    "www.xportsnews.com": "엑스포츠뉴스",
+    "xportsnews.com": "엑스포츠뉴스",
+    "thebilliards.kr": "빌리어즈",
+    "www.thebilliards.kr": "빌리어즈",
     "www.wst.tv": "World Snooker Tour",
     "wst.tv": "World Snooker Tour",
     "www.umb-carom.org": "UMB (세계캐롬연맹)",
@@ -55,7 +59,7 @@ CATEGORY_CONFIGS: dict[str, dict[str, Any]] = {
             }
         ],
         "include": ["3쿠션", "캐롬", "umb", "월드컵", "조명우", "김행직", "허정한", "에디 멕스", "당구"],
-        "exclude": ["볼링", "프로볼링", "kpba", "pba", "lpba", "팀리그", "야구", "축구", "주식", "vietnam.vn"],
+        "exclude": ["볼링", "프로볼링", "kpba", "pba", "lpba", "팀리그", "야구", "축구", "주식", "vietnam.vn", "블로그", "게임"],
     },
     "pba": {
         "label": "PBA",
@@ -69,7 +73,7 @@ CATEGORY_CONFIGS: dict[str, dict[str, Any]] = {
             }
         ],
         "include": ["pba", "lpba", "프로당구"],
-        "exclude": ["볼링", "프로볼링", "kpba", "스톰컵", "퍼펙트게임", "레인"],
+        "exclude": ["볼링", "프로볼링", "kpba", "스톰컵", "퍼펙트게임", "레인", "vietnam.vn", "블로그"],
     },
     "snooker": {
         "label": "스누커",
@@ -79,18 +83,18 @@ CATEGORY_CONFIGS: dict[str, dict[str, Any]] = {
                 "gl": "KR",
                 "ceid": "KR:ko",
                 "lang": "ko",
-                "query": "스누커 당구 OR 월드스누커 OR 마스터스 스누커",
+                "query": "스누커",
             },
             {
-                "hl": "en",
-                "gl": "GB",
-                "ceid": "GB:en",
-                "lang": "en",
-                "query": "World Snooker Tour when:30d",
+                "hl": "ko",
+                "gl": "KR",
+                "ceid": "KR:ko",
+                "lang": "ko",
+                "query": "스누커 OR 오설리번 OR 우이쩌 OR 자오신퉁",
             },
         ],
-        "include": ["스누커", "snooker", "wst", "crucible", "masters"],
-        "exclude": ["q&a", "podcast", "tickets on sale", "quiz", "how to play", "vietnam.vn"],
+        "include": ["스누커", "오설리번", "헨드리", "우이쩌", "우이저", "자오신퉁", "당구 황제"],
+        "exclude": ["셧다운", "미군", "대외 원조", "관세", "대통령", "vietnam.vn", "블로그", "게임", "치과", "복지관"],
     },
     "pool": {
         "label": "포켓볼",
@@ -100,18 +104,22 @@ CATEGORY_CONFIGS: dict[str, dict[str, Any]] = {
                 "gl": "KR",
                 "ceid": "KR:ko",
                 "lang": "ko",
-                "query": "포켓볼 당구 OR 9볼 세계선수권 OR 모스코니컵",
+                "query": "포켓9볼 OR 포켓10볼 OR 서서아 당구 OR 포켓볼 선수권 OR 포켓볼 우승",
             },
             {
-                "hl": "en",
-                "gl": "US",
-                "ceid": "US:en",
-                "lang": "en",
-                "query": "\"World Nineball Tour\" OR \"Mosconi Cup\" OR \"9-ball\" pool when:45d",
+                "hl": "ko",
+                "gl": "KR",
+                "ceid": "KR:ko",
+                "lang": "ko",
+                "query": "포켓볼 당구",
             },
         ],
-        "include": ["포켓볼", "9볼", "10볼", "모스코니컵", "서서아", "nineball", "mosconi", "9-ball", "10-ball", "matchroom", "us open pool"],
-        "exclude": ["수영장", "swimming", "betting", "fantasy", "prize pool", "pool party", "carpool", "pool noodle", "liverpool"],
+        "include": ["포켓볼", "포켓9볼", "포켓10볼", "9볼", "10볼", "모스코니컵", "서서아", "포켓당구"],
+        "exclude": [
+            "수영장", "pba", "lpba", "캐롬", "3쿠션", "vietnam.vn",
+            "블로그", "게임", "frvr", "온라인", "3d", "치과", "복지관",
+            "동호인", "주민자치", "어르신", "노인",
+        ],
     },
 }
 
@@ -254,6 +262,10 @@ def fetch_feed_items(
 
         title = clean_title(raw_title, raw_source)
         if len(title) < 8:
+            continue
+
+        # 한국어 사이트이므로 제목에 한글이 없는 외신 기사는 제외
+        if not re.search(r"[가-힣]", title):
             continue
 
         if not matches_keywords(f"{title} {raw_source}", cfg["include"], cfg["exclude"]):

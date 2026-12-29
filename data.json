@@ -3,17 +3,17 @@
   "siteNote": "매일 오전 9시(KST) GitHub Actions가 공개 뉴스 RSS에서 최신 기사를 자동 수집해 갱신합니다. 대회 일정과 랭킹은 공식 투어 발표 기준으로 관리됩니다.",
   "news": [
     {
-      "id": "snooker-rss-89e4ded7",
+      "id": "snooker-rss-46cd9044",
       "category": "snooker",
       "categoryLabel": "스누커",
       "date": "2026-12-29",
-      "title": "Is Jimmy White still a professional snooker player? Yes, but his tour card runs out after this season",
+      "title": "안 나가려다 진짜 못 나갔다…10억원짜리 대회 놓친 ‘당구 황제’의 황당 고백",
       "summary": [
-        "Nacionale에서 전한 스누커 해외 투어 최신 기사입니다. (영문 원문)",
+        "MHN스포츠에서 보도한 스누커 부문 최신 기사입니다.",
         "발행일 2026.12.29 · 상세 내용은 '원문 보기'에서 확인하세요."
       ],
-      "source": "Nacionale",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeUw5NGtoLWJxVnNjY1F3dVREVXRkeUdGb3BKZ2MtT203d2RGT0RUbVZ1Vm5Ic2JLaHN2em0waGhBZi1DVFRyNE1MdkpqTUY2YWx4NEpsaHhkSjFvTER6NG1aczlyMjRXX05CZy1pNDVqYl9sVHB2VlYwdEoyR18xQ3ZjbWlXdnREazNyWTVwRG1XNkdtOF84ajlub1Vma1JfQms2SzZWYmVEZw?oc=5"
+      "source": "MHN스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lUUczdlNhc3BVT1pxd0xXd05ITENoNUU4YTJxVzQ2RWxBNW1BWjNfS0NSX0MxQVIweWtOTGljVWVoaGZNWEdialZRRUN1QWtXQXFJMnhNUWk3QUtTdkJ3bElmbw?oc=5"
     },
     {
       "id": "carom-rss-4602a2c6",
@@ -42,17 +42,17 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EZ3I5WVllaEwxOWhwaGRISUdvU1JZd2xGd0Mya1UyTEh3VkhPQlNzalBpQlp0QnAyRWV2THZ6MkdDd19KdXhmNW9WOWZ5Zl9pWTN4NA?oc=5"
     },
     {
-      "id": "snooker-rss-c29d8be1",
+      "id": "snooker-rss-8032502b",
       "category": "snooker",
       "categoryLabel": "스누커",
       "date": "2026-12-28",
-      "title": "“It’s sod’s law” Ronnie O’Sullivan reveals how he ‘forgot’ to enter Scottish Open after missing deadline",
+      "title": "세계 챔피언 7회+'223억' 벌었는데 파산 위기라니…'스누커 황제' 헨드리, 사업 실패로 바닥까지 추락했다",
       "summary": [
-        "Totally Snookered에서 전한 스누커 해외 투어 최신 기사입니다. (영문 원문)",
+        "세계 챔피언 7회+'223억' 벌었는데 파산 위기라니…'스누커 황제' 헨드리, 사업 실패로 바닥까지 추락했다 www.xportsnews.com",
         "발행일 2026.12.28 · 상세 내용은 '원문 보기'에서 확인하세요."
       ],
-      "source": "Totally Snookered",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOdzRRRUFxTFh0OWhXY1BmTzlZX0xyNGxvT3I3bTBDRGwtYmE3NVc3N19hN0xWVnJRZXFVV3JEa1BjSV9HWHl2SjRBWjJuaVNoTkZaZE8wVUZ6Mk1wRTA1SDREaDI1VmM4bkRIeFdaWGg1bXZLR0ZJb01wOUVneTlqLWxiVk50cmVlM2VmSmRJd19aY1dMNE9iaW5nUVJhNUlYcnZ6eEwwWUM2S0dEYmhDU2JWaFZ1cVBkSXdreGNWRU9iV2FJY25XUzJodFNCcFdaczFocHo2dVUyY1NwQ3dFTjd6R0lYUzA4dEFfOTQzMmpGS1VGVG1CYktEdEN2UERRZ2UtcXpRTWQzQi1mdWlVYWhSQzlnc2lrUms1LUdRblE0X0ZodU1ubjZBcURrQXZhcDBZa3Q3dkl3MkJ6REVzTmVoYjJUanZyLXFEOHFB?oc=5"
+      "source": "엑스포츠뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CaXdSRElBQVVod1hIVi1SYVNKTzVLZXJNdlJKMWgzdmF1NXBSbjlONnJWYTNpcmJFbmlia3NVd1NzYUtHMjRFMmUyUDRnRXNmZ3loUA?oc=5"
     },
     {
       "id": "carom-rss-977524b9",
@@ -81,43 +81,17 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpVlpXNXQ3TG44dlBhZm56eldpSDd4LVg5TkV6TTk1VDJCRVBJMUJ6ZXo5R2R3eGdsZTJLSWtjQmJFckFnTGpEVmc1RkVKalVtWUEyanhEQzRxNW9UMVRQX0d5TQ?oc=5"
     },
     {
-      "id": "pool-rss-2fb0740b",
-      "category": "pool",
-      "categoryLabel": "포켓볼",
-      "date": "2026-12-26",
-      "title": "Eagle Eye Lands in Taipei: Jayson Shaw Completes the World Pool Masters Wildcard Line-Up",
-      "summary": [
-        "World Nineball Tour에서 전한 포켓볼 해외 투어 최신 기사입니다. (영문 원문)",
-        "발행일 2026.12.26 · 상세 내용은 '원문 보기'에서 확인하세요."
-      ],
-      "source": "World Nineball Tour",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZTNfbWc3MzRRc2NFaVVBdzlEeEdpZEZwOElLQ0VWU3MzemV4UXFpZi1qWG5SSEF2ZnhFTWJvaGlIMk85TUItRjdjVXkycjJ4bmtPaWc5ZXlmaGtMTDFyekJpQWZ3T1Bmc05LeVpUY1JQazA1c0xYV01GU0hDLVNVYm5vUEtNVXMySVk4SlQ0R1hmTUF1bHhXS19yQW9jOHBrVzFScUxUdGNuYl9td3FrM2EzS1I2NmlFeUV2WlA2Ukc?oc=5"
-    },
-    {
-      "id": "pool-rss-af742d01",
+      "id": "pool-rss-b1f73ccf",
       "category": "pool",
       "categoryLabel": "포켓볼",
       "date": "2026-12-25",
-      "title": "World No.1 Carlo Biado Takes First Wildcard for the 2027 World Pool Masters",
+      "title": "“포켓볼에도 10대 기대주 등장” 당구 입문 1년6개월만에 전국대회 고등부 2관왕 곽준경",
       "summary": [
-        "World Nineball Tour에서 전한 포켓볼 해외 투어 최신 기사입니다. (영문 원문)",
+        "MK빌리어드에서 보도한 포켓볼 부문 최신 기사입니다.",
         "발행일 2026.12.25 · 상세 내용은 '원문 보기'에서 확인하세요."
       ],
-      "source": "World Nineball Tour",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZkVnN3VhWWhXMGZzR0RFSV9qWUVFOUozV2FZMlpCdlQ2Mm5vbDJ1UTRKVmFMU0s3YVMtZW9FMkRKOUxPMG9Ta0l3Q3hoZWExNVdOOFkzcmlBUGhLY2dBS19DQWlyMHA0SkVkMjhsMFRlbzYwcHlxbzRHNWR3WWVwQ2RVRmxJekdneVI0TElPNDByOTJmUGdlOGlOOVlzSFFQOHRMdkZLUlZycFZSeU5pSGNOT1lFajE4dlAtUE8xaXBvWms3YmxoaXltSkxrU1A2bTM0?oc=5"
-    },
-    {
-      "id": "pool-rss-c0c791d4",
-      "category": "pool",
-      "categoryLabel": "포켓볼",
-      "date": "2026-12-25",
-      "title": "The Champion Returns: Fedor Gorst Named Third Wildcard to Defend His World Pool Masters Crown",
-      "summary": [
-        "World Nineball Tour에서 전한 포켓볼 해외 투어 최신 기사입니다. (영문 원문)",
-        "발행일 2026.12.25 · 상세 내용은 '원문 보기'에서 확인하세요."
-      ],
-      "source": "World Nineball Tour",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmt3MXVjUldMbmJGQTlRYjZzU2s4ckV6eDg0MEFsVUdpaTRZSDdsOG5JQ2dOTXh0cUU0MGI1ZXctRVJ5UjFidjBZM1pGd0lFUzA2RkFjZUMzSHA1SFR2QWVib0RINkZxRDVvelRPZXJ6LVJ4Xy1EWDllM3FvZzg4Vkh3VkIwc1RlRWNkcmFwVklmMnpPaUJnMFRWbHRhdjlkLUxHVjRzcUNBWTIyc0dJbVFZLTV1VlFZNVpON0tjRXhYdzlHekVYZzFjdmZVQkplTG5sNXVDUk1jUlJxYWJocA?oc=5"
+      "source": "MK빌리어드",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWSXlncnNiRzlaNkxOZUIweldwSm9SbTVVdEZoLVZRZnA5Nml4WVlUT0dSbFBRZkFGdFd5NU9YejdEajdfczZFQmFYd1owZnE4QXlUeg?oc=5"
     },
     {
       "id": "carom-rss-4284a707",
@@ -157,6 +131,32 @@
       ],
       "source": "MK빌리어드",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zUC00UWpiSXJ2S2llOFN3blF0UFpxNVhrYmk3SXpuR0ozVzM3MERqeFp6anFrRVZ1UlhnUGM5cy1iU0hOMG9MQkQ4cDdpSkNiZGV0bg?oc=5"
+    },
+    {
+      "id": "pool-rss-3c5cfb88",
+      "category": "pool",
+      "categoryLabel": "포켓볼",
+      "date": "2026-11-19",
+      "title": "'장애도 막지 못한 당구 열정' 말레키디스·말라노프스키, 장애인 유럽 당구선수권 포켓9볼 우승",
+      "summary": [
+        "빌리어즈에서 보도한 포켓볼 부문 최신 기사입니다.",
+        "발행일 2026.11.19 · 상세 내용은 '원문 보기'에서 확인하세요."
+      ],
+      "source": "빌리어즈",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5WHNSRTE4Wmt6cU9oZ1lJRFB5VlM5UHE2QUdSeXJLU2EtSGdSYzBidzFpbzZUU253ZlVYR2d6dXdnaFpoT09xdU1KZEo2S25yeUFqRXpFZE1WQ0laVkw4Y0hfbThCR25HMVdLODVR?oc=5"
+    },
+    {
+      "id": "pool-rss-2302a154",
+      "category": "pool",
+      "categoryLabel": "포켓볼",
+      "date": "2026-11-17",
+      "title": "“양구 유스챔피언십에서 만난 당구 새싹들” 초등부 1쿠션, 포켓9볼 우승 황재윤 김준희",
+      "summary": [
+        "MK빌리어드에서 보도한 포켓볼 부문 최신 기사입니다.",
+        "발행일 2026.11.17 · 상세 내용은 '원문 보기'에서 확인하세요."
+      ],
+      "source": "MK빌리어드",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1TmlsOTE5VjN5VzduaktyclFSV2UtV2dudHFqQVpub01XWHBYTGtKVUdSMmlBTVBEaGdRRUttZEEyQ0c4TGppVDdBWndhZHBNcXFDbw?oc=5"
     }
   ],
   "tournaments": [
