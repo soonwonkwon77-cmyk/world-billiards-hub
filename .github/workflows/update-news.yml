@@ -1,0 +1,48 @@
+name: Update Billiards News
+
+on:
+  schedule:
+    # 매일 오전 9:00 KST (UTC 00:00) 자동 실행
+    - cron: '0 0 * * *'
+  workflow_dispatch: # GitHub Actions 탭에서 수동 실행 버튼 활성화
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-billiards-news
+  cancel-in-progress: false
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest billiards news & update statuses
+        run: python3 scripts/update_news.py
+
+      - name: Validate data.json
+        run: python3 -m json.tool data.json > /dev/null
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet data.json; then
+            echo "No changes in data.json. Skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "chore(data): auto-update billiards news ($(TZ=Asia/Seoul date +%Y-%m-%d))"
+          git push origin main

@@ -19,6 +19,18 @@
   ```
   실행 후 `http://localhost:8000` 접속
 
+## 무료 자동 업데이트 (GitHub Actions)
+
+별도 서버나 유료 API 키 없이 [`.github/workflows/update-news.yml`](.github/workflows/update-news.yml)과 [`scripts/update_news.py`](scripts/update_news.py)로 뉴스를 자동 갱신합니다.
+
+- **실행 주기**: 매일 오전 **9:00 KST** (`0 0 * * *` UTC) 자동 실행
+- **수집 방식**: Google 뉴스 공개 RSS 피드 (캐롬 · PBA · 스누커 · 포켓볼, 종목당 최신 3건)
+- **대회 상태 자동 전환**: `data.json`의 `startDate`/`endDate` 기준으로 `예정` → `진행중` → `종료` 배지를 자동 갱신
+- **장애 안전장치**: 특정 피드 수집이 실패해도 기존 `data.json` 기사를 유지해 빈 화면을 방지
+- **수동 실행**: GitHub 저장소 **Actions** 탭 → **Update Billiards News** → **Run workflow**
+
+> 랭킹(`rankings`)과 신규 대회 일정(`tournaments`)은 공식 투어 발표 기준으로 필요할 때 `data.json`만 수정하면 됩니다.
+
 ## Cloudflare Pages 배포 방법
 
 1. Cloudflare 대시보드 → **Workers & Pages** → **Create** → **Pages** → **Import an existing Git repository**
@@ -29,4 +41,4 @@
    - **Build output directory**: `/`
 4. **Save and Deploy** 클릭 → 자동 발급된 `https://<프로젝트명>.pages.dev` 주소로 접속
 
-이후에는 `data.json` 파일만 수정해 `main` 브랜치에 푸시하면 Cloudflare Pages가 자동으로 재배포합니다.
+이후에는 `data.json` 파일만 수정(또는 자동 업데이트 실행)해 `main` 브랜치에 푸시하면 자동 재배포됩니다.
