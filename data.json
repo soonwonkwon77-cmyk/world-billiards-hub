@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "siteNote": "공개된 공식 투어 정보와 주요 매체 소식을 정리한 샘플 큐레이션 데이터입니다.",
   "news": [
     {
@@ -29,6 +29,34 @@
       ],
       "source": "UMB Official Calendar",
       "url": "https://www.umb-carom.org/calendar"
+    },
+    {
+      "id": "pba-1",
+      "category": "pba",
+      "categoryLabel": "PBA",
+      "date": "2026-12-13",
+      "title": "찬 차파크, 세미 사이그너에 4-3 대역전승… PBA 데뷔 첫 우승",
+      "summary": [
+        "튀르키예의 찬 차파크가 2026-27시즌 7차 투어 '하림 PBA 챔피언십' 결승에서 1-3 열세를 뒤집고 4-3(7세트 11-9)으로 승리했다.",
+        "데뷔 4년 5개월 만에 첫 정상에 오르며 역대 27번째 챔피언과 우승 상금 1억원의 주인공이 됐다.",
+        "대회 최고 애버리지(웰컴톱랭킹상)는 4.462를 기록한 이상대(우리금융캐피탈)가 차지했다."
+      ],
+      "source": "한겨레",
+      "url": "https://www.hani.co.kr/arti/sports/sports_general/1291862.html"
+    },
+    {
+      "id": "pba-2",
+      "category": "pba",
+      "categoryLabel": "PBA",
+      "date": "2026-12-12",
+      "title": "김진아, 4년 5개월 만에 LPBA 첫 우승… 박정현에 4-2 승리",
+      "summary": [
+        "고양 킨텍스 PBA 스타디움에서 열린 '하림 LPBA 챔피언십' 결승에서 김진아가 박정현을 세트스코어 4-2로 꺾고 정상에 올랐다.",
+        "LPBA 입성 5번째 시즌, 4년 5개월의 기다림 끝에 생애 첫 우승 트로피를 들어 올렸다.",
+        "PBA·LPBA 투어는 휴식기 이후 2027년 1월 16일 팀리그 5라운드와 2월 8차 투어로 이어진다."
+      ],
+      "source": "PBA (프로당구협회)",
+      "url": "https://www.pbatour.org/ko/media/press/detail?seq=pres2026121314562799"
     },
     {
       "id": "snooker-1",
@@ -131,6 +159,28 @@
       "status": "예정",
       "broadcast": "BBC · Eurosport · WST Play",
       "officialUrl": "https://www.wst.tv/themasters"
+    },
+    {
+      "id": "t-5",
+      "category": "pba",
+      "categoryLabel": "PBA",
+      "name": "웰컴저축은행 PBA 팀리그 2026-2027 (5라운드)",
+      "dateRange": "2027.01.16 개막",
+      "location": "고양 킨텍스 PBA 스타디움",
+      "status": "예정",
+      "broadcast": "BilliardsTV · MBC SPORTS+ · SBS Sports · PBA TV",
+      "officialUrl": "https://www.pbatour.org/ko/tournament/schedule/index"
+    },
+    {
+      "id": "t-6",
+      "category": "pba",
+      "categoryLabel": "PBA",
+      "name": "2026-2027 PBA·LPBA 월드 챔피언십",
+      "dateRange": "2027.02.27 – 03.07",
+      "location": "개최지 추후 발표 (LPBA 02.26 개막)",
+      "status": "예정",
+      "broadcast": "BilliardsTV · SBS Sports · MBC SPORTS+ · PBA TV",
+      "officialUrl": "https://www.pbatour.org/ko/tournament/schedule/index"
     }
   ],
   "rankings": {
@@ -142,6 +192,16 @@
         { "rank": 1, "name": "에디 멕스", "country": "BE", "score": "464 pts" },
         { "rank": 2, "name": "조명우", "country": "KR", "score": "396 pts" },
         { "rank": 3, "name": "베르카이 카라쿠르트", "country": "TR", "score": "324 pts" }
+      ]
+    },
+    "pba": {
+      "label": "PBA · 2026-27 상금 랭킹",
+      "updatedAt": "2026-12 기준 (정규투어 누적)",
+      "officialUrl": "https://www.pbatour.org/ko/stats/ranking_prize/index",
+      "players": [
+        { "rank": 1, "name": "조건휘", "country": "KR", "score": "2.18억 원" },
+        { "rank": 2, "name": "김영원", "country": "KR", "score": "2.13억 원" },
+        { "rank": 3, "name": "응우옌꾸옥응우옌", "country": "VN", "score": "1.115억 원" }
       ]
     },
     "snooker": {

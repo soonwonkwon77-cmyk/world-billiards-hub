@@ -6,13 +6,20 @@
  */
 
 const CATEGORY_META = {
-  all: { label: '전체', order: ['carom', 'snooker', 'pool'] },
+  all: { label: '전체', order: ['carom', 'pba', 'snooker', 'pool'] },
   carom: {
     label: '캐롬',
     badgeClass:
       'bg-[#FDF1F1] text-[#9A2C2C] border-[#F2D5D5] dark:bg-[#321B1B] dark:text-[#F1A3A3] dark:border-[#532B2B]',
     dotClass: 'bg-[#B03A3A]',
     rankAccent: 'text-[#9A2C2C] dark:text-[#F1A3A3]',
+  },
+  pba: {
+    label: 'PBA',
+    badgeClass:
+      'bg-[#FEF6E8] text-[#9A5B06] border-[#F1DCB5] dark:bg-[#2E2212] dark:text-[#F2C066] dark:border-[#4F3B1F]',
+    dotClass: 'bg-[#C4760A] dark:bg-[#F2C066]',
+    rankAccent: 'text-[#9A5B06] dark:text-[#F2C066]',
   },
   snooker: {
     label: '스누커',
@@ -154,7 +161,7 @@ function updateTabStyles() {
     const dot = btn.querySelector('span');
     if (dot) {
       if (isActive) {
-        dot.classList.remove('bg-[#B03A3A]', 'bg-[#0F5C43]', 'dark:bg-[#45B08C]', 'bg-[#1D5B8C]', 'dark:bg-[#60A5FA]');
+        dot.classList.remove('bg-[#B03A3A]', 'bg-[#C4760A]', 'dark:bg-[#F2C066]', 'bg-[#0F5C43]', 'dark:bg-[#45B08C]', 'bg-[#1D5B8C]', 'dark:bg-[#60A5FA]');
         dot.classList.add('bg-white/90', 'dark:bg-[#0B1410]/80');
       } else {
         const cat = btn.dataset.category;
