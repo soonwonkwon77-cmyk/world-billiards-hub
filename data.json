@@ -1,7 +1,33 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "siteNote": "매일 오전 9시(KST) GitHub Actions가 공개 뉴스 RSS에서 최신 기사를 자동 수집해 갱신합니다. 대회 일정과 랭킹은 공식 투어 발표 기준으로 관리됩니다.",
   "news": [
+    {
+      "id": "pba-rss-5ec5099d",
+      "category": "pba",
+      "categoryLabel": "PBA",
+      "date": "2026-12-30",
+      "title": "프로당구 PBA 윤영달 총재 “2027년, 신뢰 다지고 저변 넓히는 해 될 것”",
+      "summary": [
+        "데일리안에서 보도한 PBA 부문 최신 기사입니다.",
+        "발행일 2026.12.30 · 상세 내용은 '원문 보기'에서 확인하세요."
+      ],
+      "source": "데일리안",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV01ESGt5M1VIOUJYQ1U0Y0tWbFVnSm1CVnhNVGtYNDdSdUU0ODBLTVEyM3hhVTZIZXBPQzctSmxWSHVwc2tRTlp4ZzlBWHpLSF96TllCbHNyZGtwc2RrcG80V3NhS19XSWtodTg1bzF5Q2t4MmN2ZlRYM2tMT05Bd0cyanA0Q25pSVR3dWRWSTZZdEJFd2RkclU5OU5VTGJVNDM2LWFuU2pFdF9Ob2FpMkVCaWpHVEJFcndldW5MZWt6RndRbjhmOHNLU2JzandWcmgwV3VPSmwtMU94NV9pWEkwTQ?oc=5"
+    },
+    {
+      "id": "pool-rss-cad380d2",
+      "category": "pool",
+      "categoryLabel": "포켓볼",
+      "date": "2026-12-30",
+      "title": "[2026 당구] 男포켓볼 이대규 3개 대회 석권…서서아 세계女포켓볼 올스타 선정",
+      "summary": [
+        "MK빌리어드에서 보도한 포켓볼 부문 최신 기사입니다.",
+        "발행일 2026.12.30 · 상세 내용은 '원문 보기'에서 확인하세요."
+      ],
+      "source": "MK빌리어드",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xSWh2dmp0VlItVGd0cjBUbGp6Nmtsa3dIa2FQYXN6YnFSajJlWUMxRTUyeGdSdTZCbWlOMlp5OUotRzBmZlFjaDZfcUZkVVVlM3RFcw?oc=5"
+    },
     {
       "id": "snooker-rss-46cd9044",
       "category": "snooker",
@@ -14,19 +40,6 @@
       ],
       "source": "MHN스포츠",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lUUczdlNhc3BVT1pxd0xXd05ITENoNUU4YTJxVzQ2RWxBNW1BWjNfS0NSX0MxQVIweWtOTGljVWVoaGZNWEdialZRRUN1QWtXQXFJMnhNUWk3QUtTdkJ3bElmbw?oc=5"
-    },
-    {
-      "id": "carom-rss-4602a2c6",
-      "category": "carom",
-      "categoryLabel": "캐롬",
-      "date": "2026-12-28",
-      "title": "'3쿠션 미래 이끌 10대 유망주' 김건윤·김도현·송윤도…\"라이벌이자 친구, 우리가 한국 당구의 미래\"",
-      "summary": [
-        "빌리어즈에서 보도한 캐롬 부문 최신 기사입니다.",
-        "발행일 2026.12.28 · 상세 내용은 '원문 보기'에서 확인하세요."
-      ],
-      "source": "빌리어즈",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jWTdaVVN6Q0l3MFAwRzZuUHdURFJRckRVWFE4bHZnMVZwRHZxcEZSM0lRUGxHZHFtQmhnVlhXakNBZzZMcTBldVZNdGtCRDc2eFUyaDJ6eEkwOXVsdXQ0OVg4OHpBTS1ZdEktQlVn?oc=5"
     },
     {
       "id": "snooker-rss-6b4c8afd",
@@ -120,17 +133,17 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aQml1U18xTXFDQ0h6OEphUVBHdXdrNFIzUjh1YXdhejE5UjdUcUxtaXZLMGRwbUVCc2F2TEVaTldBdlFUQXo1ZXhEaWhCSGlrZU1GTlhZOUk3c1ZQSWVJSXhqc1NrUndm?oc=5"
     },
     {
-      "id": "pba-rss-2363e785",
-      "category": "pba",
-      "categoryLabel": "PBA",
-      "date": "2026-12-16",
-      "title": "“그동안 부진, 공무원 아내 덕에 버텼다” 차파크 ‘튀르키예 매치’서 사이그너에 1:3→4:3 역전승…PBA 데뷔 1636일 만에 첫 우승",
+      "id": "carom-rss-45a230c0",
+      "category": "carom",
+      "categoryLabel": "캐롬",
+      "date": "2026-12-15",
+      "title": "[당구] 3쿠션 조명우, 아시아 선수 첫 2년 연속 UMB 월드컵 시즌 챔피언",
       "summary": [
-        "MK빌리어드에서 보도한 PBA 부문 최신 기사입니다.",
-        "발행일 2026.12.16 · 상세 내용은 '원문 보기'에서 확인하세요."
+        "천지일보에서 보도한 캐롬 부문 최신 기사입니다.",
+        "발행일 2026.12.15 · 상세 내용은 '원문 보기'에서 확인하세요."
       ],
-      "source": "MK빌리어드",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zUC00UWpiSXJ2S2llOFN3blF0UFpxNVhrYmk3SXpuR0ozVzM3MERqeFp6anFrRVZ1UlhnUGM5cy1iU0hOMG9MQkQ4cDdpSkNiZGV0bg?oc=5"
+      "source": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqdlhyQVlxMV94UGQyMzN4MkRIamdSbVljQlFWU1k2M3BSaHVjdUp1Vk5ZMnF4Z3pTVlZrQmRDRi1OcFhCeGdDMnBhUTZHeTdXdmZzMldKaWFycE4xdzdlV19CQWNRRk1GYVE?oc=5"
     },
     {
       "id": "pool-rss-3c5cfb88",
@@ -144,19 +157,6 @@
       ],
       "source": "빌리어즈",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5WHNSRTE4Wmt6cU9oZ1lJRFB5VlM5UHE2QUdSeXJLU2EtSGdSYzBidzFpbzZUU253ZlVYR2d6dXdnaFpoT09xdU1KZEo2S25yeUFqRXpFZE1WQ0laVkw4Y0hfbThCR25HMVdLODVR?oc=5"
-    },
-    {
-      "id": "pool-rss-2302a154",
-      "category": "pool",
-      "categoryLabel": "포켓볼",
-      "date": "2026-11-17",
-      "title": "“양구 유스챔피언십에서 만난 당구 새싹들” 초등부 1쿠션, 포켓9볼 우승 황재윤 김준희",
-      "summary": [
-        "MK빌리어드에서 보도한 포켓볼 부문 최신 기사입니다.",
-        "발행일 2026.11.17 · 상세 내용은 '원문 보기'에서 확인하세요."
-      ],
-      "source": "MK빌리어드",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1TmlsOTE5VjN5VzduaktyclFSV2UtV2dudHFqQVpub01XWHBYTGtKVUdSMmlBTVBEaGdRRUttZEEyQ0c4TGppVDdBWndhZHBNcXFDbw?oc=5"
     }
   ],
   "tournaments": [
