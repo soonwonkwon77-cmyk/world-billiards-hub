@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "siteNote": "매일 오전 9시(KST) GitHub Actions가 공개 뉴스 RSS에서 최신 기사를 자동 수집해 갱신합니다. 대회 일정과 랭킹은 공식 투어 발표 기준으로 관리됩니다.",
   "news": [
     {
@@ -81,19 +81,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGRkt3QzRjNmV3bDNGQll5Z0xwVTZ0T2JfMEVtVWZzNG0waDU4MFRpTFFabmlaU0xBbERsTEZ5Z1Y2ZDhLNGcwOGFQbkM1anhkTm1rVA?oc=5"
     },
     {
-      "id": "pba-rss-13c3d807",
-      "category": "pba",
-      "categoryLabel": "PBA",
-      "date": "2026-12-26",
-      "title": "‘18세 신성’ 김영원, 프로 당구 2차 투어 정상…통산 4승·상금 5억원 돌파 [PBA]",
-      "summary": [
-        "쿠키뉴스에서 보도한 PBA 부문 최신 기사입니다.",
-        "발행일 2026.12.26 · 상세 내용은 '원문 보기'에서 확인하세요."
-      ],
-      "source": "쿠키뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpVlpXNXQ3TG44dlBhZm56eldpSDd4LVg5TkV6TTk1VDJCRVBJMUJ6ZXo5R2R3eGdsZTJLSWtjQmJFckFnTGpEVmc1RkVKalVtWUEyanhEQzRxNW9UMVRQX0d5TQ?oc=5"
-    },
-    {
       "id": "pool-rss-b1f73ccf",
       "category": "pool",
       "categoryLabel": "포켓볼",
@@ -120,19 +107,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmcGZJNHdEVFJHdVl5M1ZUNXQtMFBYN01jOEh5NE95Y04xREtFZ3NkTnBHbkJvMEFTRjc5OXBFSkRSbWxGTVNDZk1mRjI1ZHp0SmZDVw?oc=5"
     },
     {
-      "id": "pba-rss-c572717d",
-      "category": "pba",
-      "categoryLabel": "PBA",
-      "date": "2026-12-21",
-      "title": "김진아, 데뷔 4년 5개월 만에 LPBA 첫 결승…박정현과 우승 격돌",
-      "summary": [
-        "김진아, 데뷔 4년 5개월 만에 LPBA 첫 결승…박정현과 우승 격돌 https://www.2news.co.kr/",
-        "발행일 2026.12.21 · 상세 내용은 '원문 보기'에서 확인하세요."
-      ],
-      "source": "2news.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aQml1U18xTXFDQ0h6OEphUVBHdXdrNFIzUjh1YXdhejE5UjdUcUxtaXZLMGRwbUVCc2F2TEVaTldBdlFUQXo1ZXhEaWhCSGlrZU1GTlhZOUk3c1ZQSWVJSXhqc1NrUndm?oc=5"
-    },
-    {
       "id": "carom-rss-45a230c0",
       "category": "carom",
       "categoryLabel": "캐롬",
@@ -144,6 +118,32 @@
       ],
       "source": "천지일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqdlhyQVlxMV94UGQyMzN4MkRIamdSbVljQlFWU1k2M3BSaHVjdUp1Vk5ZMnF4Z3pTVlZrQmRDRi1OcFhCeGdDMnBhUTZHeTdXdmZzMldKaWFycE4xdzdlV19CQWNRRk1GYVE?oc=5"
+    },
+    {
+      "id": "pba-rss-fce179e0",
+      "category": "pba",
+      "categoryLabel": "PBA",
+      "date": "2026-12-14",
+      "title": "튀르키예 출신 차파크, 사이그너 꺾고 프로당구 데뷔 첫 우승",
+      "summary": [
+        "연합뉴스에서 보도한 PBA 부문 최신 기사입니다.",
+        "발행일 2026.12.14 · 상세 내용은 '원문 보기'에서 확인하세요."
+      ],
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tSGVoNEYtVjI3eEE1MzhTRHdIX3NkQlRLaHZHRi12VG91NGJPWHpiMjBEOFl1eFBrb3VqbDZKczlZaFRpcWdnaWVyUW00bVdRTk1YdU1SRmpScVHSAWBBVV95cUxPUmxUQjdfRjVud1JNQ1NGTFVtb1lTQ0RRdzJSNERHQ1JPYmNWekZuY1pjWW1fVVFmZHptN1JHcWY3TlluRHJWdWM5WEl6TG1Ib3BsM00zdUtJOG5waWg0RVQ?oc=5"
+    },
+    {
+      "id": "pba-rss-2363e785",
+      "category": "pba",
+      "categoryLabel": "PBA",
+      "date": "2026-12-14",
+      "title": "“그동안 부진, 공무원 아내 덕에 버텼다” 차파크 ‘튀르키예 매치’서 사이그너에 1:3→4:3 역전승…PBA 데뷔 1636일 만에 첫 우승",
+      "summary": [
+        "MK빌리어드에서 보도한 PBA 부문 최신 기사입니다.",
+        "발행일 2026.12.14 · 상세 내용은 '원문 보기'에서 확인하세요."
+      ],
+      "source": "MK빌리어드",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zUC00UWpiSXJ2S2llOFN3blF0UFpxNVhrYmk3SXpuR0ozVzM3MERqeFp6anFrRVZ1UlhnUGM5cy1iU0hOMG9MQkQ4cDdpSkNiZGV0bg?oc=5"
     },
     {
       "id": "pool-rss-3c5cfb88",
