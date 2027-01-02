@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01",
+  "lastUpdated": "2027-01-02",
   "siteNote": "매일 오전 9시(KST) GitHub Actions가 공개 뉴스 RSS에서 최신 기사를 자동 수집해 갱신합니다. 대회 일정과 랭킹은 공식 투어 발표 기준으로 관리됩니다.",
   "news": [
     {
@@ -16,17 +16,17 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaFI5YlZESV83TGZZOVVVOHFLbHFxMzdSM3V0U1R2c3JfZkYzUjFZYnJTTFBHZ05wRTFiSm5YNllvOXp0eDloaTMyMUR5Xzl6LV9ERUtQOVJMZFQ1VEZ4Vkw1QXJGanlkbi13Ym43aG9IN2t0c2t5Q0hXZ3BwelA5WA?oc=5"
     },
     {
-      "id": "pba-rss-b4537314",
+      "id": "pba-rss-6d85fa37",
       "category": "pba",
       "categoryLabel": "PBA",
       "date": "2027-01-01",
-      "title": "프로당구 PBA 윤영달 총재 “2027년, 신뢰 다지고 저변 넓히는 해 될 것”",
+      "title": "프로 당구 PBA 윤영달 총재 “2027년, 신뢰 다지고 저변 넓히는 해 될 것” [신년사]",
       "summary": [
-        "스포츠월드에서 보도한 PBA 부문 최신 기사입니다.",
+        "쿠키뉴스에서 보도한 PBA 부문 최신 기사입니다.",
         "발행일 2027.01.01 · 상세 내용은 '원문 보기'에서 확인하세요."
       ],
-      "source": "스포츠월드",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mMlBVMDl6Q2Y4cHlqbGZ4TFFWVWV0TWRIWFFaR0x3aTZ6Q1NEWURNRTd0Y1htZjgtYjR0SE9oMTVtVTctQ2ZJaUxDRDd4eE9yOU1aUEhhWXFhaVlDU0FhYkJB?oc=5"
+      "source": "쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HLUxib2ViM241WWZDZ3l1RjJfSUNiNFc1cmxacG9yRUxCOVd5b3pDcnZxaURoamJiTjlVSTMwaTFBazNxU3ExeGFhSExxdTkydzI1dWFrTmFzb1pEWEZPRTdxUQ?oc=5"
     },
     {
       "id": "pba-rss-465a34f7",
@@ -79,19 +79,6 @@
       ],
       "source": "MHN스포츠",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lUUczdlNhc3BVT1pxd0xXd05ITENoNUU4YTJxVzQ2RWxBNW1BWjNfS0NSX0MxQVIweWtOTGljVWVoaGZNWEdialZRRUN1QWtXQXFJMnhNUWk3QUtTdkJ3bElmbw?oc=5"
-    },
-    {
-      "id": "carom-rss-4602a2c6",
-      "category": "carom",
-      "categoryLabel": "캐롬",
-      "date": "2026-12-28",
-      "title": "'3쿠션 미래 이끌 10대 유망주' 김건윤·김도현·송윤도…\"라이벌이자 친구, 우리가 한국 당구의 미래\"",
-      "summary": [
-        "빌리어즈에서 보도한 캐롬 부문 최신 기사입니다.",
-        "발행일 2026.12.28 · 상세 내용은 '원문 보기'에서 확인하세요."
-      ],
-      "source": "빌리어즈",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jWTdaVVN6Q0l3MFAwRzZuUHdURFJRckRVWFE4bHZnMVZwRHZxcEZSM0lRUGxHZHFtQmhnVlhXakNBZzZMcTBldVZNdGtCRDc2eFUyaDJ6eEkwOXVsdXQ0OVg4OHpBTS1ZdEktQlVn?oc=5"
     },
     {
       "id": "snooker-rss-6b4c8afd",
@@ -157,6 +144,19 @@
       ],
       "source": "MK빌리어드",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tYmZfd0YxZk1nRldDTHp1WTFUS1FpOE9KdDV5WkdSam9Ia0NydTJyZi0wamppblcyU3IyRFduc1hhaFpmQnVUSUZnZDVfUnFQZzhsZA?oc=5"
+    },
+    {
+      "id": "carom-rss-45a230c0",
+      "category": "carom",
+      "categoryLabel": "캐롬",
+      "date": "2026-12-15",
+      "title": "[당구] 3쿠션 조명우, 아시아 선수 첫 2년 연속 UMB 월드컵 시즌 챔피언",
+      "summary": [
+        "천지일보에서 보도한 캐롬 부문 최신 기사입니다.",
+        "발행일 2026.12.15 · 상세 내용은 '원문 보기'에서 확인하세요."
+      ],
+      "source": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqdlhyQVlxMV94UGQyMzN4MkRIamdSbVljQlFWU1k2M3BSaHVjdUp1Vk5ZMnF4Z3pTVlZrQmRDRi1OcFhCeGdDMnBhUTZHeTdXdmZzMldKaWFycE4xdzdlV19CQWNRRk1GYVE?oc=5"
     }
   ],
   "tournaments": [
